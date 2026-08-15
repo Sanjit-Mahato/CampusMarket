@@ -23,8 +23,8 @@
 
 ### 2. Installation
 ```bash
-git clone https://github.com/Vikaspal505/Canpus-market-match-maker.git
-cd Canpus-market-match-maker
+git clone https://github.com/Sanjit-Mahato/CampusMarket.git
+cd CampusMarket
 npm install
 ```
 
