@@ -1,3 +1,4 @@
+- **Deployed Link:** https://loquacious-moxie-5f6a2e.netlify.app/
 
 # Campus Market Matchmaker 📚🎓
 
